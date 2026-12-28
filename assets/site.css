@@ -391,6 +391,7 @@ figcaption .os { font-weight: 400; color: var(--haze); font-size: 13.5px; letter
   .facts { margin-top: 20px; }
 
   .trace-fig { position: relative; top: 0; height: 380px; }
+  .trace-fig .bottle .num { opacity: 1; }  /* phones: this figure sits above the steps, so it always shows a stocked tag */
   .state { display: none; }
   .steps .now { display: block; }
   /* the bottle being followed rides along in a slim strip while its steps scroll past */
