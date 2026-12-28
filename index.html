@@ -1,258 +1,157 @@
-<!DOCTYPE html>
-<html lang="en" class="no-js" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Horreum — Wine reserve &amp; locker management for venues</title>
-<meta name="description" content="Horreum runs a venue’s wine locker program end to end — the ledger, the labels, the pulls — and gives every member a collection worth showing off.">
+<title>Horreum: wine locker programs, run from a phone</title>
+<meta name="description" content="Horreum runs a venue’s wine locker program. Staff stock and pull QR-tagged bottles from their phones; members see every bottle they keep with you, pinned to where it was grown.">
 <link rel="canonical" href="https://horreum.cloud/">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Horreum">
-<meta property="og:title" content="Horreum — Wine reserve &amp; locker management for venues">
-<meta property="og:description" content="Horreum runs a venue’s wine locker program end to end — the ledger, the labels, the pulls — and gives every member a collection worth showing off.">
+<meta property="og:title" content="Horreum: wine locker programs, run from a phone">
+<meta property="og:description" content="Horreum runs a venue’s wine locker program. Staff stock and pull QR-tagged bottles from their phones; members see every bottle they keep with you, pinned to where it was grown.">
 <meta property="og:url" content="https://horreum.cloud/">
-<meta property="og:image" content="https://horreum.cloud/assets/img/og.png">
+<meta property="og:image" content="https://horreum.cloud/assets/img/og.jpg?v=41">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Horreum: the Atlas globe at night with a gold pin over Champagne, beside the line “Your wine lockers hold the world.”">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Horreum — Wine reserve &amp; locker management for venues">
-<meta name="twitter:description" content="Horreum runs a venue’s wine locker program end to end — the ledger, the labels, the pulls — and gives every member a collection worth showing off.">
-<meta name="twitter:image" content="https://horreum.cloud/assets/img/og.png">
-<meta name="theme-color" content="#0B0B0C">
-<meta name="color-scheme" content="dark light">
+<meta name="twitter:title" content="Horreum: wine locker programs, run from a phone">
+<meta name="twitter:description" content="Horreum runs a venue’s wine locker program. Staff stock and pull QR-tagged bottles from their phones; members see every bottle they keep with you, pinned to where it was grown.">
+<meta name="twitter:image" content="https://horreum.cloud/assets/img/og.jpg?v=41">
+<meta name="theme-color" content="#070a12">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/playfair-display-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/cormorant-garamond-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/josefin-sans-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts.css">
-<link rel="stylesheet" href="/assets/site.css?v=32">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=41">
 <script>document.documentElement.className='js';</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Horreum", "legalName": "HORREUM LLC", "url": "https://horreum.cloud", "logo": "https://horreum.cloud/assets/img/icon-512.png", "email": "gabriel@horreum.cloud", "address": {"@type": "PostalAddress", "addressLocality": "Grand Rapids", "addressRegion": "MI", "addressCountry": "US"}, "sameAs": []}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Horreum", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iOS, Android", "description": "Wine reserve and locker management for restaurants, clubs and wine bars, with a member app.", "url": "https://app.horreum.cloud", "publisher": {"@type": "Organization", "name": "HORREUM LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Horreum", "legalName": "HORREUM LLC", "url": "https://horreum.cloud", "logo": "https://horreum.cloud/assets/img/icon-512.png", "email": "gabriel@horreum.cloud", "address": {"@type": "PostalAddress", "addressLocality": "Grand Rapids", "addressRegion": "MI", "addressCountry": "US"}, "sameAs": []}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Horreum", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iOS, Android", "description": "Wine locker management for restaurants and country clubs, with a member app.", "url": "https://app.horreum.cloud", "publisher": {"@type": "Organization", "name": "HORREUM LLC"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Horreum — home"><img class="g-dark" src="/assets/img/glyph-cream.svg" alt="" width="26" height="26"><img class="g-light" src="/assets/img/glyph-dark.svg" alt="" width="26" height="26"><span>Horreum</span></a>
-    <nav class="nav" aria-label="Primary"><a href="/venues">Venues</a><a href="/members">Members</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/support">Support</a></nav>
-    <div class="header-cta">
-      <a class="btn btn--ghost" href="https://app.horreum.cloud">Sign in</a>
-      <a class="btn btn--gold" href="/contact?kind=demo">Request a demo</a>
+    <a class="brand" href="/" aria-label="Horreum home"><img src="/assets/img/glyph.svg" alt="" width="30" height="30">Horreum</a>
+    <nav aria-label="Main"><a href="/venues">Venues</a><a href="/members">Members</a><a href="/about">About</a></nav>
+    <div class="right">
+      <a class="signin" href="https://app.horreum.cloud">Sign in</a>
+      <a class="btn btn--sm" href="/contact">Request a demo</a>
     </div>
-    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 9h16M4 15h16"/></svg></button>
+    <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </header>
+<div class="sheet" id="menu">
+  <div class="bar">
+    <a class="brand" href="/" aria-label="Horreum home"><img src="/assets/img/glyph.svg" alt="" width="27" height="27">Horreum</a>
+    <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="menu">Close</button>
+  </div>
+  <nav aria-label="Menu">
+    <a href="/venues">Venues</a><a href="/members">Members</a><a href="/about">About</a>
+    <a class="minor" href="/support">Support</a><a class="minor" href="/security">Security</a>
+  </nav>
+  <div class="actions">
+    <a class="btn" href="/contact">Request a demo</a>
+    <a class="btn btn--line" href="https://app.horreum.cloud">Sign in</a>
+  </div>
+</div>
+
 <main id="main">
-
-<section class="h-hero">
-  <div class="wrap">
-    <p class="eyebrow">Wine reserve &amp; locker management</p>
-    <h1>Every bottle, <em>accounted for.</em></h1>
-    <p class="lead">Horreum runs a venue’s wine locker program end to end — the ledger, the labels, the pulls — and gives every member a collection worth showing off.</p>
-    <div class="cta-row">
-      <a class="btn btn--gold btn--lg" href="/contact?kind=demo">Request a demo <svg class="arr" width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h12M9 1l4 4-4 4"/></svg></a>
-      <a class="btn btn--ghost btn--lg" href="#how">See how it works</a>
+<section class="hero">
+  <div class="atlas" aria-hidden="true">
+    <canvas id="atlas-canvas"></canvas>
+    <div class="atlas-label" id="atlas-label">
+      <span class="ring"></span>
+      <span class="text"><span class="atlas-place"></span><span class="atlas-bottle"></span></span>
     </div>
-    <p class="hero-note">Runs on the phones your staff already carry · iPhone and Android</p>
   </div>
-  <div class="trio" aria-label="The Horreum member app">
-    <div class="phone"><div class="phone-body"><img src="/assets/shots/locker.webp?v=2" alt="A member’s locker in the Horreum app: a dark wooden cabinet holding their bottles, with bottle and wine counts above" width="924" height="2000" fetchpriority="high" decoding="async"></div></div>
-    <div class="phone"><div class="phone-body"><img src="/assets/shots/atlas.webp?v=2" alt="The Atlas: a night globe with gold pins where the member’s wines were made" width="654" height="1415" fetchpriority="high" decoding="async"></div></div>
-    <div class="phone"><div class="phone-body"><img src="/assets/shots/collection.webp?v=2" alt="The Collection: a member’s cellar sheet, ready to print or share" width="654" height="1415" fetchpriority="high" decoding="async"></div></div>
+  <div class="wrap">
+    <h1>Your wine lockers hold the world.</h1>
+    <p class="lede">Horreum runs your locker program and puts each member’s bottles in an app.</p>
+    <div class="cta">
+      <a class="btn" href="/contact">Request a demo</a>
+      <a class="link" href="#venues">See how it works</a>
+    </div>
+  </div>
+  <div class="stores"><a class="store" href="https://apps.apple.com/us/app/id6812951302" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=cloud.horreum.app" aria-label="Get it on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#00f076" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#ff3a44" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/><path fill="#ffd500" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/></svg><span><small>Get it on</small>Google Play</span></a></div>
+</section>
+
+<section class="band venue" id="venues">
+  <div class="wrap">
+    <div class="words">
+      <h2>Staff run it from phones they already carry.</h2>
+      <p class="intro">A wine locker program keeps members’ bottles at your venue between visits. Running one well takes real care. Horreum keeps that care and takes record keeping off your team.</p>
+      <ol class="life">
+        <li><b>Tag</b>Horreum ships QR tags to your venue. One goes on each bottle.</li>
+        <li><b>Stock</b>Scan a tag, then pick its wine from your catalog or enter its basics. That bottle now sits in its member’s locker.</li>
+        <li><b>Pull</b>Scan again when a bottle is opened. Each pull is recorded against that exact bottle, whether poured in-house or boxed to go.</li>
+        <li><b>Answer</b>Members request bottles from your list and message your team. Requests wait in one queue until someone fulfills them.</li>
+      </ol>
+      <p class="more"><a class="link" href="/venues">More for venues</a></p>
+    </div>
+    <div class="shots swipe">
+      <figure><div class="phone phone--framed"><div class="phone-body"><img src="/assets/shots/n-android-s02-find.webp?v=41" width="620" height="1322" loading="lazy" decoding="async" alt="Find a bottle on an Android phone: a member’s Cabernet, its locker number, three bottles listed by storage spot and tag code, and a Scan a tag button"></div></div><figcaption><b>Find a bottle<span class="os">Android</span></b>Whose it is, where each one sits, which tag it wears.</figcaption></figure>
+      <figure><div class="phone phone--framed"><div class="phone-body"><img src="/assets/shots/n-iphone-s01-scan.webp?v=41" width="620" height="1278" loading="lazy" decoding="async" alt="Staff Scan screen on iPhone: a large Scan now button, with a field to type a tag code instead"></div></div><figcaption><b>Scan<span class="os">iPhone</span></b>One button to stock a bottle or log a pull.</figcaption></figure>
+    </div>
   </div>
 </section>
 
-<section class="sec">
+<section class="band member" id="members">
   <div class="wrap">
-    <div class="wrap--narrow center" style="margin-bottom:64px">
-      <p class="eyebrow">Why Horreum</p>
-      <h2>A locker program runs on trust. <em>Horreum keeps the record behind it.</em></h2>
-      <p class="lead">Venues put real care into looking after their members’ bottles. As a program grows, more of that care goes into the records — what is in each locker, where each bottle sits, what was opened and when. Horreum carries that part, so your team can stay with the guest.</p>
-    </div>
-    <div class="grid grid--3">
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><h3>One shared record</h3><p>Every member, locker and bottle in one place, so the floor, the bar and the office are always looking at the same thing.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg></span><h3>A history for every bottle</h3><p>Who stocked it, who pulled it, when and for whom — kept as the work happens, so the answer is there whenever a member asks.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/><path d="M11 8v3l2 1.5"/></svg></span><h3>The right bottle, right away</h3><p>At 7:45 on a Saturday, the server is walked straight to the member’s bottle and where it sits. The table isn’t kept waiting.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="how">
-  <div class="wrap">
-    <div class="wrap--narrow center" style="margin-bottom:24px">
-      <p class="eyebrow">How it works</p>
-      <h2>Label. Stock. <em>Serve.</em></h2>
-    </div>
-    <div class="story">
-      <div class="story-stage" aria-hidden="true">
-        <div class="phone"><div class="phone-body"><div class="stack">
-          <img src="/assets/shots/scan.webp?v=2" alt="" width="654" height="1415" loading="lazy" decoding="async">
-          <img src="/assets/shots/overview.webp?v=2" alt="" width="654" height="1415" loading="lazy" decoding="async">
-          <img src="/assets/shots/hunt.webp?v=2" alt="" width="924" height="2000" loading="lazy" decoding="async">
-        </div></div></div>
-      </div>
+    <div class="split-head">
+      <h2>Members get a locker they can open from anywhere.</h2>
       <div>
-        <div class="chapter">
-          <div class="num">01</div>
-          <h3>Label</h3>
-          <p>Your QR labels come from Horreum, minted in batches and registered before they ship, so a label cannot be forged, duplicated or lost to a misprint. Nothing to print. A tag comes back into circulation when its bottle leaves.</p>
-          <div class="shot-m"><div class="phone"><div class="phone-body"><img src="/assets/shots/scan.webp?v=2" alt="The staff Scan page: one button to scan a bottle’s QR tag, or type the code" width="654" height="1415" loading="lazy" decoding="async"></div></div></div>
-        </div>
-        <div class="chapter">
-          <div class="num">02</div>
-          <h3>Stock</h3>
-          <p>Adding a bottle starts by scanning the QR tag that goes on it. Then the wine: pick it from your catalog, or enter its basics — producer, vintage, type — if it is not in the system yet. Then the locker, and where the bottle physically sits. The member’s collection updates that moment, and the activity log records who did it and when.</p>
-          <div class="shot-m"><div class="phone"><div class="phone-body"><img src="/assets/shots/overview.webp?v=2" alt="The venue overview: inventory value, bottles and lockers in the program, open requests" width="654" height="1415" loading="lazy" decoding="async"></div></div></div>
-        </div>
-        <div class="chapter">
-          <div class="num">03</div>
-          <h3>Serve</h3>
-          <p>At the table, the member shows a code from their collection. The server scans it, is walked to the exact bottle and its storage spot, confirms it by scanning the bottle’s tag, and logs the pull. The member gets a note — and a chance to rate the bottle.</p>
-          <div class="shot-m"><div class="phone"><div class="phone-body"><img src="/assets/shots/hunt.webp?v=2" alt="Find a bottle: the wine, whose locker, each bottle’s storage spot and tag" width="924" height="2000" loading="lazy" decoding="async"></div></div></div>
-        </div>
+        <p class="intro">It carries your venue’s name and your wine list. What they see is their own bottles, kept well, and a reason to add another.</p>
+        <p class="more"><a class="link" href="/members">More for members</a></p>
       </div>
+    </div>
+    <div class="row4 swipe">
+      <figure><div class="phone phone--framed"><div class="phone-body"><img src="/assets/shots/n-iphone-m01-locker.webp?v=41" width="620" height="1278" loading="lazy" decoding="async" alt="Locker page on iPhone in the night theme: a dark wood cabinet holding four bottles, with 23 bottles and 19 wines counted above"><video class="screen-film" muted loop playsinline preload="none" poster="/assets/shots/locker-open-poster.webp?v=41" data-film aria-hidden="true" tabindex="-1" disablepictureinpicture><source src="/assets/shots/locker-open.mp4?v=41" type="video/mp4"></video></div></div><figcaption><b>Locker<span class="os">iPhone</span></b>Their bottles in a cabinet that opens with a twist of its lock.</figcaption></figure>
+      <figure><div class="phone phone--framed"><div class="phone-body"><img src="/assets/shots/n-android-m02-atlas.webp?v=41" width="620" height="1322" loading="lazy" decoding="async" alt="Atlas on an Android phone: a globe at night with gold pins over Napa Valley, Champagne and Mendoza"></div></div><figcaption><b>Atlas<span class="os">Android</span></b>NASA imagery, with a pin wherever their wines were grown.</figcaption></figure>
+      <figure><div class="phone phone--framed"><div class="phone-body"><img src="/assets/shots/n-iphone-m04-collection-bottles.webp?v=41" width="620" height="1278" loading="lazy" decoding="async" alt="Collection on iPhone: label-less bottle renders beside each wine’s name, region and tasting note"></div></div><figcaption><b>Collection<span class="os">iPhone</span></b>Every bottle with its tasting note, ready to print or share.</figcaption></figure>
+      <figure><div class="phone phone--framed"><div class="phone-body"><img src="/assets/shots/n-iphone-m06-history.webp?v=41" width="620" height="1278" loading="lazy" decoding="async" alt="History on iPhone: a bottle enjoyed with a five-star review, a year-in-the-cellar summary, and bottles added to a locker"></div></div><figcaption><b>History<span class="os">iPhone</span></b>Bottles enjoyed, rated, with a photo kept from that evening.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="sec">
+<section class="band close">
   <div class="wrap">
-    <div class="split" style="margin-bottom:72px;align-items:end">
-      <div>
-        <p class="eyebrow">For venues</p>
-        <h2>The program you would be <em>proud to explain.</em></h2>
-      </div>
-      <div>
-        <p class="lead">Everything the floor, the bar and the office need, in one record that never disagrees with itself.</p>
-        <div class="cta-row"><a class="btn btn--ghost" href="/venues">Everything for venues <svg class="arr" width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h12M9 1l4 4-4 4"/></svg></a></div>
+    <div>
+      <h2>See it on your floor.</h2>
+      <p class="sub">A thirty-minute walkthrough with the person who built it.</p>
+      <div class="cta">
+        <a class="btn" href="/contact">Request a demo</a>
+        <a class="link" href="mailto:gabriel@horreum.cloud">gabriel@horreum.cloud</a>
       </div>
     </div>
-    <div class="grid grid--4">
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><h3>The ledger</h3><p>Every member, every locker, every bottle — house-purchased or brought in — with its vintage, where it sits, and its full history.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"/></svg></span><h3>Labels that last</h3><p>Durable QR labels, minted in batches and registered before they ship to you. Void a batch that goes missing; reclaim a tag when its bottle leaves.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M9 3v18"/></svg></span><h3>Storage spots</h3><p>A locker is where a bottle belongs; the bar cooler is where it might sit tonight. Name your spots per location and every bottle knows both.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/><path d="M11 8v3l2 1.5"/></svg></span><h3>Find my bottle</h3><p>The member shows a code; the server is walked to the exact bottle. A wrong bottle is refused before it ever leaves the cooler.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 4.5a3 3 0 0 1 0 6"/><path d="M17 13.5a5.5 5.5 0 0 1 3.5 5.5"/></svg></span><h3>Roles and approvals</h3><p>Servers submit pulls; managers approve. Each account carries exactly the permissions you give it — enforced by the database, not the screen.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg></span><h3>Activity, append-only</h3><p>A full chain of custody: every add, pull, request and change, with who and when. Filter by day, week, month, or your own range.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-1.5 3-5 5-5 9a5 5 0 0 0 10 0c0-4-3.5-6-5-9z"/><path d="M12 21v-4"/></svg></span><h3>Catalog and tasting notes</h3><p>Your list, per location, with prices and vintages. Horreum writes the tasting note for every wine — long-form, guest-ready, one voice.</p></div>
-      <div class="card "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l8-16 8 16"/><path d="M8 13h8"/></svg></span><h3>Your brand, your locations</h3><p>White-label from the first screen: your logo, your themes, your locker finishes. Add locations as you grow; each keeps its own catalog, staff and records.</p></div>
-    </div>
+    <dl class="facts">
+      <div><dt>Pricing</dt><dd><a href="/contact?kind=pricing">Contact for pricing</a></dd></div>
+      <div><dt>Apps</dt><dd>App Store and Google Play</dd></div>
+      <div><dt>Branding</dt><dd>Your venue’s name throughout</dd></div>
+    </dl>
   </div>
 </section>
-
-
-<section class="sec">
-  <div class="wrap">
-    <div class="wrap--narrow center" style="margin-bottom:64px">
-      <p class="eyebrow">iPhone and Android</p>
-      <h2>Every new account is <em>walked through it.</em></h2>
-      <p class="lead">The first time someone signs in, Horreum takes them through the app stop by stop — the overview, the scanner, the lockers — on whichever phone they carry. It can be skipped at any time.</p>
-    </div>
-    <div class="trio trio--flat">
-      <div class="phone phone--android"><div class="phone-body"><img src="/assets/shots/a-overview.webp?v=2" alt="The staff tour on an Android phone, stop one: the venue at a glance — inventory value, bottles on hand, active lockers, open requests" width="720" height="1604" loading="lazy" decoding="async"></div></div>
-      <div class="phone phone--android"><div class="phone-body"><img src="/assets/shots/a-scan.webp?v=2" alt="The staff tour on an Android phone, stop two: scan a tag to open a bottle’s card and log a pull" width="720" height="1604" loading="lazy" decoding="async"></div></div>
-      <div class="phone phone--android"><div class="phone-body"><img src="/assets/shots/a-lockers.webp?v=2" alt="The staff tour on an Android phone, stop three: the lockers list, and what is inside one" width="720" height="1604" loading="lazy" decoding="async"></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="atlas">
-  <div class="wrap">
-    <div class="copy">
-      <p class="eyebrow">For members · The Atlas</p>
-      <h2>The cellar, <em>region by region.</em></h2>
-      <p class="lead">Members don’t get a spreadsheet. They get the world at night — and a gold pin wherever one of their bottles was made. Tap a region to see what grows there, and how far it travelled to their table.</p>
-      <div class="cta-row" style="margin-top:28px"><a class="btn btn--ghost" href="/members">Everything for members <svg class="arr" width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h12M9 1l4 4-4 4"/></svg></a></div>
-    </div>
-    <div class="atlas-map" aria-hidden="true">
-      <img src="/assets/img/atlas-night.webp" alt="" width="2049" height="1024" loading="lazy" decoding="async">
-      <div class="pins">
-        <span class="pin" style="left:25.7%;top:50.7%">22</span>
-        <span class="pin" style="left:34.2%;top:40.5%">17</span>
-        <span class="pin" style="left:45.3%;top:55.3%">9</span>
-        <span class="pin" style="left:22.5%;top:59.5%">5</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
-    <div class="split">
-      <div class="duo">
-        <div class="phone"><div class="phone-body"><img src="/assets/shots/history.webp?v=2" alt="History: bottles enjoyed and rated, with a line about the evening" width="654" height="1415" loading="lazy" decoding="async"></div></div>
-        <div class="phone"><div class="phone-body"><img src="/assets/shots/bottle.webp?v=2" alt="A wine’s card in Browse: Horreum’s tasting note, the story behind the wine, and a gold Request for my Locker button" width="654" height="1415" loading="lazy" decoding="async"></div></div>
-      </div>
-      <div>
-        <p class="eyebrow">For members</p>
-        <h2>A collection worth <em>showing off.</em></h2>
-        <ul>
-          <li><b>The Locker.</b> Their own cabinet, in a finish of their choosing, with every bottle standing in it.</li>
-          <li><b>The Collection.</b> Every bottle with Horreum’s tasting note and the story behind it, drawn as a cellar sheet they can print or share.</li>
-          <li><b>History, ratings and a journal.</b> What they enjoyed, what they thought of it, and a line about the evening it was opened.</li>
-          <li><b>Show your server.</b> One tap on a bottle shows the code that brings it to the table.</li>
-          <li><b>Requests and messages.</b> Ask for a bottle from the list, or a word with the team, without picking up the phone.</li>
-          <li><b>Two faces.</b> Classic by day, midnight after dark — it follows the clock.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec center">
-  <div class="wrap--narrow">
-    <p class="eyebrow">Pricing</p>
-    <h2>Contact us for pricing.</h2>
-    <p class="lead">Tell us a little about your program and we’ll be in touch.</p>
-    <div class="cta-row" style="margin-top:30px"><a class="btn btn--gold" href="/contact?kind=pricing">Contact us <svg class="arr" width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h12M9 1l4 4-4 4"/></svg></a></div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
-    <div class="split split--rev">
-      <div class="card boxed">
-        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        <h3>Built to be trusted with other people’s wine.</h3>
-        <p>Each venue’s data is isolated by row-level security in Postgres. Staff permissions are enforced by the database itself. Card payments, when a venue turns them on, are handled by Stripe and never pass through Horreum. The activity log is append-only.</p>
-        <p style="margin-top:18px"><a href="/security">How Horreum handles data →</a></p>
-      </div>
-      <div>
-        <p class="eyebrow">Trust</p>
-        <h2>Records that can be <em>relied on.</em></h2>
-        <p class="lead">A locker program is a promise to members. The software that runs it should be at least as careful as the people who make that promise.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="finale">
-  <div class="wrap--narrow">
-    <h2>See it on <em>your floor.</em></h2>
-    <p class="lead">A thirty-minute walkthrough with the person who built it.</p>
-    <div class="cta-row" style="margin-top:34px"><a class="btn btn--gold btn--lg" href="/contact?kind=demo">Request a demo <svg class="arr" width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 5h12M9 1l4 4-4 4"/></svg></a><a class="btn btn--ghost btn--lg" href="mailto:gabriel@horreum.cloud" data-hz="email">gabriel@horreum.cloud</a></div>
-  </div>
-</section>
-
 </main>
-<footer class="site-footer">
+
+<footer class="foot">
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="brand" href="/"><img class="g-dark" src="/assets/img/glyph-cream.svg" alt="" width="26" height="26"><img class="g-light" src="/assets/img/glyph-dark.svg" alt="" width="26" height="26"><span>Horreum</span></a>
-        <p class="small" style="max-width:340px">The storehouse for your members’ wine. Reserve and locker management for restaurants, clubs and wine bars.</p>
-        <p class="small muted">HORREUM LLC · Grand Rapids, Michigan</p>
-      </div>
-      <div><h4>Product</h4><a href="/venues">For venues</a><a href="/members">For members</a><a href="/pricing">Pricing</a><a href="/security">Security</a><a href="https://app.horreum.cloud">Sign in</a></div>
-      <div><h4>Company</h4><a href="/about">About</a><a href="/contact">Contact</a><a href="/contact?kind=demo">Request a demo</a></div>
-      <div><h4>Support</h4><a href="/support">Help &amp; FAQ</a><a href="mailto:gabriel@horreum.cloud" data-hz="support">gabriel@horreum.cloud</a><a href="/privacy">Privacy policy</a><a href="/terms">Terms of service</a><a href="/delete-account">Delete your account</a></div>
+    <div>
+      <a class="brand" href="/"><img src="/assets/img/glyph.svg" alt="" width="30" height="30">Horreum</a>
+      <p class="about">Wine locker software for restaurants and country clubs, with an app for their members.</p>
+      <div class="stores"><a class="store" href="https://apps.apple.com/us/app/id6812951302" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=cloud.horreum.app" aria-label="Get it on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#00f076" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#ff3a44" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/><path fill="#ffd500" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/></svg><span><small>Get it on</small>Google Play</span></a></div>
     </div>
-    <div class="fine"><span>© <span data-hz="year">2026</span> HORREUM LLC. All rights reserved.</span><span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/security">Security</a></span></div>
+    <nav aria-label="Product"><h2>Product</h2><a href="/venues">Venues</a><a href="/members">Members</a><a href="/contact">Demo</a><a href="https://app.horreum.cloud">Sign in</a></nav>
+    <nav aria-label="Company"><h2>Company</h2><a href="/about">About</a><a href="/contact?kind=contact">Contact</a><a href="/support">Support</a></nav>
+    <nav aria-label="Legal"><h2>Legal</h2><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
+    <p class="legal">© <span data-hz="year">2026</span> HORREUM LLC, Grand Rapids, Michigan</p>
   </div>
 </footer>
-<script src="/assets/site.js?v=32"></script>
+
+<div class="dock"><span class="brand"><img src="/assets/img/glyph.svg" alt="" width="24" height="24">Horreum</span><a class="btn btn--sm" href="/contact">Request a demo</a></div>
+<div class="upright" role="alert">Turn your phone upright</div>
+<script src="/assets/site.js?v=41" defer></script>
+<script src="/assets/globe.js?v=41" defer></script>
 </body>
 </html>

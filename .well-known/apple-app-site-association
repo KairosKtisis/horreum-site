@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["NM64RRRK75.cloud.horreum.app"],
+        "components": [
+          { "/": "/", "?": { "tag": "*" }, "comment": "bottle tag QR codes" },
+          { "/": "/", "?": { "pull": "*" } },
+          { "/": "/", "?": { "find": "*" } }
+        ]
+      }
+    ]
+  }
+}

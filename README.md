@@ -9,32 +9,39 @@ console under **Requests → Website leads**.
 ## Layout
 
 ```
-index.html        Home                 support.html    Help & FAQ (App Store support URL)
-venues.html       For venues           security.html   How data is handled
-members.html      For members          privacy.html    Privacy policy (App Store privacy URL)
-pricing.html      Pricing              terms.html      Terms of service
-about.html        Founder story        404.html        Not found
-contact.html      Demo / contact form
-assets/site.css   assets/site.js   assets/fonts.css + assets/fonts/   assets/img/   assets/shots/
+index.html        Home (Atlas globe hero)   support.html         Help and FAQ (App Store support URL)
+venues.html       For venues                security.html        How data is handled
+members.html      For members               privacy.html         Privacy policy (App Store privacy URL)
+about.html        Founder and company       terms.html           Terms of service
+contact.html      Demo / contact form       delete-account.html  Account deletion (store listings)
+pricing.html      "Contact for pricing"     404.html             Not found
+assets/site.css   assets/site.js   assets/globe.js   assets/fonts/   assets/img/   assets/shots/
 sitemap.xml  robots.txt  site.webmanifest  CNAME  .nojekyll  favicon.png  apple-touch-icon.png
-_build/           the page generator (optional — see below)
+.well-known/apple-app-site-association   iOS universal links (copied from horreum-platform/store/well-known)
+_build/           page generator, legal text, share-card source
 ```
 
-Links are extensionless (`/pricing`); GitHub Pages, Cloudflare Pages and Netlify all serve
-`pricing.html` for that path.
+Links are extensionless (`/venues`); GitHub Pages serves `venues.html` for that path.
+
+One dark theme, top to bottom; there is no light theme. Type: Schibsted Grotesk (everything) and
+Cormorant Garamond italic (place names on the globe only), both self-hosted.
 
 ## Editing
 
-Two ways:
+Pages are generated: edit `_build/build.py` (page bodies, header, footer, store links, the `SHOTS`
+table of product screenshots) and run `python3 _build/build.py` from this folder. If you hand-edit a
+generated page, don't run the generator afterwards.
 
-1. **Edit the HTML directly.** Each page is complete. The header and footer are repeated in every
-   file — search for `site-header` / `site-footer` to change them everywhere.
-2. **Regenerate from the templates.** `python3 _build/build.py` (from this folder) rewrites every
-   page from `_build/pages_a.py`, `_build/pages_b.py` and `_build/shell.py`. If you edit the HTML by
-   hand, don't run the generator afterwards (it will overwrite your edits).
-
-Pricing is by inquiry (no number on the site). The one address the site quotes (`gabriel@horreum.cloud`)
-lives in `assets/site.js`; change it there and every page follows.
+- **Legal pages** (privacy, terms, security, delete-account) take their wording from `_build/legal/*.html`.
+  That wording backs the store listings; restyle freely, reword only on purpose.
+- **Product shots** live in `assets/shots/`. To swap one, replace the file and update its row in `SHOTS`
+  (file, width, height, device, alt).
+- **Share card**: `_build/og.html` opened at 1200x630 (served from the repo root) is the source of
+  `assets/img/og.jpg` (the page meta points at the JPEG; `og.png` stays only for links cached from before); `_build/og.html?still` at 720x720 is the source of `assets/img/globe-still.webp`.
+- **Store badges** are built in HTML/CSS (`.store`). Swap in Apple's and Google's official badge artwork
+  when it is on hand.
+- Pricing is by inquiry ("Contact for pricing"); no figure appears anywhere on the site.
+- The one address the site quotes is `gabriel@horreum.cloud` (`MAIL` in `_build/build.py`, `HZ.email` in `assets/site.js`).
 
 ## Deploy — GitHub Pages at the apex (recommended)
 
