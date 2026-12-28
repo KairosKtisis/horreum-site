@@ -11,7 +11,7 @@ Product shots live in assets/shots/. To swap one, replace the file and update SH
 import os, re, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = '48'
+V = '49'
 APPSTORE = 'https://apps.apple.com/us/app/id6812951302'
 PLAY = 'https://play.google.com/store/apps/details?id=cloud.horreum.app'
 APP = 'https://app.horreum.cloud'
@@ -317,7 +317,7 @@ PAGES['venues'] = dict(path='/venues', title='Horreum for venues: run a wine loc
         </li>
         <li>
           <h3>Stock</h3>
-          <p>Scan its tag, then pick that wine from your catalog or enter its basics. Choose a locker and where it physically sits: bar cooler, walk‑in, cellar.</p>
+          <p>Scan its tag, then pick that wine from your catalog or enter its basics. Choose a locker and where it physically sits: bar cooler, walk‑in, cellar. The locker number goes on the tag in wet‑erase marker.</p>
           <p class="now"><b>Locker 7</b> sitting in bar cooler</p>
         </li>
         <li>
@@ -327,7 +327,7 @@ PAGES['venues'] = dict(path='/venues', title='Horreum for venues: run a wine loc
         </li>
         <li>
           <h3>Reuse</h3>
-          <p>A pulled bottle’s tag comes back. Reclaim it and it’s ready for another bottle.</p>
+          <p>A pulled bottle’s tag comes back. Wipe the number away, reclaim it, and it’s ready for another bottle.</p>
           <p class="now"><b>Tag HRM-K7M2QXA</b> ready for another bottle</p>
         </li>
       </ol>
