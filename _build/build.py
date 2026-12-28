@@ -11,7 +11,7 @@ Product shots live in assets/shots/. To swap one, replace the file and update SH
 import os, re, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = '41'
+V = '42'
 APPSTORE = 'https://apps.apple.com/us/app/id6812951302'
 PLAY = 'https://play.google.com/store/apps/details?id=cloud.horreum.app'
 APP = 'https://app.horreum.cloud'
