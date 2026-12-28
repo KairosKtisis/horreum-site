@@ -131,19 +131,42 @@
     } catch (e) {}
   }
 
-  /* Venues: the bottle beside the steps shows where it stands as each step passes */
+  /* Venues: the bottle beside the steps shows where it stands for the step being read. That step is the last one
+     whose heading has reached the reading line: just under the sticky strip on phones, two fifths of the way down
+     the window beside the desktop figure. It is worked out from where the headings are on every scroll, so it is
+     the same in both directions and after a fast flick, and never runs ahead. */
   function trace() {
-    var fig = document.querySelector('.trace-fig'); if (!fig || !('IntersectionObserver' in window)) return;
-    var steps = document.querySelectorAll('.trace .steps li'), groups = document.querySelectorAll('.trace .state');
+    var fig = document.querySelector('.trace-fig'); if (!fig) return;
+    var strip = document.querySelector('.trace-strip');
+    var heads = document.querySelectorAll('.trace .steps li h3'), groups = document.querySelectorAll('.trace .state');
+    if (!heads.length) return;
+    var cur = -1, queued = false;
     function show(i) {
+      if (i === cur) return; cur = i;
       for (var g = 0; g < groups.length; g++) { var states = groups[g].querySelectorAll('span'); for (var k = 0; k < states.length; k++) states[k].classList.toggle('on', k === i); }
-      fig.classList.toggle('numbered', i === 1 || i === 2);   /* its locker number is written on the tag once it is stocked */
+      var num = i === 1 || i === 2;   /* its locker number is written on the tag while it sits in a locker */
+      fig.classList.toggle('numbered', num);
+      if (strip) strip.classList.toggle('numbered', num);
     }
+    function line() {
+      if (strip && strip.offsetParent !== null) {
+        var top = parseFloat(getComputedStyle(strip).top) || 0;
+        return top + strip.offsetHeight + 64;   /* a step counts once its number and heading sit just under the strip */
+      }
+      return window.innerHeight * 0.4;
+    }
+    function measure() {
+      queued = false;
+      var y = line(), i = 0;
+      for (var k = 0; k < heads.length; k++) if (heads[k].getBoundingClientRect().top <= y) i = k;
+      show(i);
+    }
+    function ask() { if (!queued) { queued = true; requestAnimationFrame(measure); } }
     root.classList.add('trace-live');
-    var io = new IntersectionObserver(function (en) {
-      en.forEach(function (e) { if (e.isIntersecting) show(Array.prototype.indexOf.call(steps, e.target)); });
-    }, { rootMargin: '-42% 0px -42% 0px', threshold: 0 });
-    for (var i = 0; i < steps.length; i++) io.observe(steps[i]);
+    window.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    window.addEventListener('load', ask);
+    measure();
   }
 
   /* short muted loops inside phone screens: play only while on screen, and not at all under reduced motion
