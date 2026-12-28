@@ -123,7 +123,6 @@
       if (kind === 'pricing') {
         if (h) h.textContent = 'Contact for pricing.';
         if (p) p.textContent = 'Tell us about your program and Gabriel will reply within one business day.';
-        if (m && !m.value) m.placeholder = 'Tell me about your program and I’ll send pricing.';
       } else if (kind === 'contact') {
         if (h) h.textContent = 'Get in touch.';
         if (p) p.textContent = 'A question, an introduction, anything else. Gabriel replies within one business day.';
@@ -138,6 +137,7 @@
     var steps = document.querySelectorAll('.trace .steps li'), groups = document.querySelectorAll('.trace .state');
     function show(i) {
       for (var g = 0; g < groups.length; g++) { var states = groups[g].querySelectorAll('span'); for (var k = 0; k < states.length; k++) states[k].classList.toggle('on', k === i); }
+      fig.classList.toggle('numbered', i === 1 || i === 2);   /* its locker number is written on the tag once it is stocked */
     }
     root.classList.add('trace-live');
     var io = new IntersectionObserver(function (en) {

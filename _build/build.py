@@ -24,7 +24,7 @@ SHOTS = {
     'locker':     ('n-iphone-m01-locker.webp', 620, 1278, 'framed', 'Locker page on iPhone in the night theme: a dark wood cabinet holding four bottles, with 23 bottles and 19 wines counted above', 'iphone'),
     'atlas':      ('n-android-m02-atlas.webp', 620, 1322, 'framed', 'Atlas on an Android phone: a globe at night with gold pins over Napa Valley, Champagne and Mendoza', 'android'),
     'collection': ('n-iphone-m04-collection-bottles.webp', 620, 1278, 'framed', 'Collection on iPhone: label-less bottle renders beside each wine’s name, region and tasting note', 'iphone'),
-    'history':    ('n-iphone-m06-history.webp', 620, 1278, 'framed', 'History on iPhone: a bottle enjoyed with a five-star review, a year-in-the-cellar summary, and bottles added to a locker', 'iphone'),
+    'history':    ('n-iphone-m06-history.webp', 620, 1278, 'framed', 'History on iPhone: a bottle enjoyed with a five-star review, a year-in-the-cellar summary and bottles added to a locker', 'iphone'),
     'scan-a':     ('n-android-s01-scan.webp', 620, 1322, 'framed', 'Staff Scan screen on an Android phone: a large Scan now button, with a field to type a tag code instead', 'android'),
     'scan':       ('n-iphone-s01-scan.webp', 620, 1278, 'framed', 'Staff Scan screen on iPhone: a large Scan now button, with a field to type a tag code instead', 'iphone'),
     'find-a':     ('n-android-s02-find.webp', 620, 1322, 'framed', 'Find a bottle on an Android phone: a member’s Cabernet, its locker number, three bottles listed by storage spot and tag code, and a Scan a tag button', 'android'),
@@ -220,17 +220,17 @@ PAGES['index'] = dict(path='/', title='Horreum: wine locker programs, run from a
   <div class="wrap">
     <div class="words">
       <h2>Staff run it from phones they already carry.</h2>
-      <p class="intro">A wine locker program keeps members’ bottles at your venue between visits. Running one well takes real care. Horreum keeps that care and takes record keeping off your team.</p>
+      <p class="intro">A wine locker program keeps members’ bottles at your venue between visits. Running one well takes real care. Horreum keeps that care and takes record keeping off your team’s hands.</p>
       <ol class="life">
         <li><b>Tag</b>Horreum ships QR tags to your venue. One goes on each bottle.</li>
-        <li><b>Stock</b>Scan a tag, then pick its wine from your catalog or enter its basics. That bottle now sits in its member’s locker.</li>
+        <li><b>Stock</b>Scan a bottle’s tag, then pick its wine from your catalog or enter its basics. That bottle now sits in its member’s locker.</li>
         <li><b>Pull</b>Scan again when a bottle is opened. Each pull is recorded against that exact bottle, whether poured in-house or boxed to go.</li>
         <li><b>Answer</b>Members request bottles from your list and message your team. Requests wait in one queue until someone fulfills them.</li>
       </ol>
       <p class="more"><a class="link" href="/venues">More for venues</a></p>
     </div>
     <div class="shots swipe">
-      {fig('find-a', 'Find a bottle', 'Whose it is, where each one sits, which tag it wears.')}
+      {fig('find-a', 'Find a bottle', 'Whose they are, where each one sits, which tag each wears.')}
       {fig('scan', 'Scan', 'One button to stock a bottle or log a pull.')}
     </div>
   </div>
@@ -241,7 +241,7 @@ PAGES['index'] = dict(path='/', title='Horreum: wine locker programs, run from a
     <div class="split-head">
       <h2>Members get a locker they can open from anywhere.</h2>
       <div>
-        <p class="intro">It carries your venue’s name and your wine list. What they see is their own bottles, kept well, and a reason to add another.</p>
+        <p class="intro">It carries your venue’s name and your wine list. They see their own bottles, kept well, and a reason to add another.</p>
         <p class="more"><a class="link" href="/members">More for members</a></p>
       </div>
     </div>
@@ -249,7 +249,7 @@ PAGES['index'] = dict(path='/', title='Horreum: wine locker programs, run from a
       {fig('locker', 'Locker', 'Their bottles in a cabinet that opens with a twist of its lock.')}
       {fig('atlas', 'Atlas', 'NASA imagery, with a pin wherever their wines were grown.')}
       {fig('collection', 'Collection', 'Every bottle with its tasting note, ready to print or share.')}
-      {fig('history', 'History', 'Bottles enjoyed, rated, with a photo kept from that evening.')}
+      {fig('history', 'History', 'Bottles enjoyed and rated, with keepsake photos.')}
     </div>
   </div>
 </section>
@@ -283,32 +283,34 @@ PAGES['venues'] = dict(path='/venues', title='Horreum for venues: run a wine loc
 <section class="band trace" id="bottle">
   <div class="wrap">
     <div class="trace-fig" aria-hidden="true">
-      <img class="bottle" src="/assets/img/bottle.webp?v={V}" width="320" height="1056" alt="" decoding="async">
-      <div class="tag">{QR}HRM-7K2Q4MD</div>
+      <div class="bottle">
+        <img src="/assets/img/bottle-tag.webp?v={V}" width="480" height="1584" alt="" decoding="async">
+        <img class="num" src="/assets/img/bottle-tag-7.webp?v={V}" width="480" height="1584" alt="" decoding="async">
+      </div>
       <p class="state">
-        <span class="on"><b>Tag HRM-7K2Q4MD</b>On a bottle, not yet in a locker</span>
+        <span class="on"><b>Tag HRM-K7M2QXA</b>On a bottle, not yet in a locker</span>
         <span><b>Locker 7</b>Sitting in bar cooler</span>
         <span><b>Pulled Saturday, 7:52 pm</b>Poured in-house, approved by a manager</span>
-        <span><b>Tag HRM-7K2Q4MD</b>Reclaimed, ready for another bottle</span>
+        <span><b>Tag HRM-K7M2QXA</b>Reclaimed, ready for another bottle</span>
       </p>
     </div>
     <div>
       <h2>One bottle, start to finish.</h2>
       <p class="intro">Every bottle in your program wears a QR tag. Follow one.</p>
       <div class="trace-strip" aria-hidden="true">
-        <img src="/assets/img/bottle-side.webp?v={V}" width="396" height="120" alt="" decoding="async">
+        <img src="/assets/img/bottle-tag-side.webp?v={V}" width="528" height="160" alt="" decoding="async">
         <p class="state">
-          <span class="on"><b>Tag HRM-7K2Q4MD</b>On a bottle, not yet in a locker</span>
+          <span class="on"><b>Tag HRM-K7M2QXA</b>On a bottle, not yet in a locker</span>
           <span><b>Locker 7</b>Sitting in bar cooler</span>
           <span><b>Pulled Saturday, 7:52 pm</b>Approved by a manager</span>
-          <span><b>Tag HRM-7K2Q4MD</b>Ready for another bottle</span>
+          <span><b>Tag HRM-K7M2QXA</b>Ready for another bottle</span>
         </p>
       </div>
       <ol class="steps" style="margin-top:clamp(40px,5vw,72px)">
         <li>
           <h3>Tag</h3>
           <p>Horreum ships QR tags to your venue, already registered to you. One goes on each bottle.</p>
-          <p class="now"><b>Tag HRM-7K2Q4MD</b> on a bottle, not yet in a locker</p>
+          <p class="now"><b>Tag HRM-K7M2QXA</b> on a bottle, not yet in a locker</p>
         </li>
         <li>
           <h3>Stock</h3>
@@ -317,13 +319,13 @@ PAGES['venues'] = dict(path='/venues', title='Horreum for venues: run a wine loc
         </li>
         <li>
           <h3>Pull</h3>
-          <p>Scan again when it’s opened, and that exact bottle leaves your record, poured in-house or boxed to go. Servers submit a pull; a manager approves it.</p>
+          <p>Scan again when it’s opened, and that exact bottle leaves its locker, poured in-house or boxed to go. Servers submit a pull; a manager approves it.</p>
           <p class="now"><b>Pulled Saturday, 7:52 pm</b> approved by a manager</p>
         </li>
         <li>
           <h3>Reuse</h3>
           <p>A pulled bottle’s tag comes back. Reclaim it and it’s ready for another bottle.</p>
-          <p class="now"><b>Tag HRM-7K2Q4MD</b> ready for another bottle</p>
+          <p class="now"><b>Tag HRM-K7M2QXA</b> ready for another bottle</p>
         </li>
       </ol>
     </div>
@@ -337,19 +339,19 @@ PAGES['venues'] = dict(path='/venues', title='Horreum for venues: run a wine loc
       <p class="intro">They tap it in their collection and show your server a code. One scan names its locker, where it sits and which tag it wears.</p>
       <p class="intro">Scan a bottle in hand and Horreum confirms it, or tells you it belongs to someone else. A wrong bottle never leaves your cooler.</p>
     </div>
-    {fig('find', 'Find a bottle', 'Whose it is, where each one sits, which tag it wears.', cls='lit')}
+    {fig('find', 'Find a bottle', 'Whose they are, where each one sits, which tag each wears.', cls='lit')}
   </div>
 </section>
 
 <section class="band duo">
   <div class="wrap">
     <div>
-      <h2>Managers see a whole program at once.</h2>
+      <h2>Managers see your whole program at once.</h2>
       <dl class="spec">
         <div><dt>Roles and approvals</dt><dd>Each account carries its own permissions: add bottles, log pulls, approve pulls, edit your catalog, manage tags. Floor staff submit and managers approve.</dd></div>
         <div><dt>Activity</dt><dd>Every add, pull, request and change, with who did it and when. Corrections are new entries, so history stays intact.</dd></div>
         <div><dt>Catalog and notes</dt><dd>Your list with vintages, varietals and regions. Horreum writes a guest-ready tasting note for every wine.</dd></div>
-        <div><dt>Members</dt><dd>Add a member and send an invitation; they set up with a code sent to their email. Announcements reach everyone. Conversations stay one to one.</dd></div>
+        <div><dt>Members</dt><dd>Add a member and send an invitation; they set up their account with a code sent to their email. Announcements reach everyone. Conversations stay one to one.</dd></div>
         <div><dt>Payments, if you want them</dt><dd>Members can pay for requested bottles in their app through your own Stripe account. Or keep invoicing as you do now.</dd></div>
         <div><dt>Your brand</dt><dd>Your logo and themes on members’ phones, your locker finish in their locker.</dd></div>
       </dl>
@@ -390,29 +392,29 @@ def feature(key, h2, text, flip=False, extra=''):
 
 PAGES['members'] = dict(path='/members', title='Horreum for members: your wine locker on your phone',
     dock_cta='<a class="btn btn--sm" href="#start" data-store>Get the app</a>',
-    desc='If your venue keeps wine for you, Horreum shows every bottle in your locker, where it was grown, and what you’ve opened. For iPhone and Android.',
+    desc='If your venue keeps wine for you, Horreum shows every bottle in your locker, where it was grown and what you’ve opened. For iPhone and Android.',
     body=f'''
 <section class="door door--hero">
   <img src="/assets/img/facade-night.webp?v={V}" width="880" height="1380" alt="Horreum’s sign-in screen: a brick storehouse front at night, two lanterns lit beside its door, Horreum lettered on a stone plaque above" fetchpriority="high" decoding="async">
   <div class="wrap">
     <h1>Your bottles, wherever you are.</h1>
-    <p class="lede">If your venue keeps wine for you, Horreum is how you see it: every bottle in your locker, where it was grown, and what you’ve opened.</p>
+    <p class="lede">If your venue keeps wine for you, Horreum is how you see it: every bottle in your locker, where it was grown and what you’ve opened.</p>
     <div class="cta">{stores()}</div>
-    <p class="note" style="margin-top:22px;max-width:25em">You come in through this door. It’s lit by the real sun and moon where you are, in that day’s weather.</p>
+    <p class="note" style="margin-top:22px;max-width:25em">You come in through this door. It’s lit by the real sun and moon at your time of day, in your venue’s weather.</p>
   </div>
 </section>
 {feature('locker', 'Your locker, as a room you can open.', 'Your bottles stand in a cabinet set in a plaster wall, in light that follows the sun. Twist its lock and it opens.')}
-{feature('atlas', 'See where each bottle was grown.', 'Atlas is a globe built from NASA imagery, with a gold pin on every region in your locker. Turn it, zoom in, and request a bottle from somewhere you haven’t tried.', flip=True)}
+{feature('atlas', 'See where each bottle was grown.', 'Atlas is a globe built from NASA imagery, with a gold pin on every region your bottles come from. Turn it, zoom in and request a bottle from somewhere you haven’t tried.', flip=True)}
 {feature('collection', 'Every bottle comes with its story.', 'Each wine carries a tasting note and an account of its people and place. Your whole collection prints or shares as one sheet.')}
-{feature('history', 'What you opened, and how it was.', 'Rate a bottle, keep a line about that evening, and hold on to a keepsake photo if your venue took one.', flip=True)}
+{feature('history', 'What you opened, and how it was.', 'Rate a bottle, keep a line about that evening and hold on to a keepsake photo if your venue took one.', flip=True)}
 
 <section class="band table">
   <div class="wrap">
     <h2>At your table.</h2>
     <dl class="spec">
       <div><dt>Have a bottle brought out</dt><dd>Tap a bottle and show your server its code. They scan it and go straight to your bottle.</dd></div>
-      <div><dt>Request a bottle</dt><dd>Ask for one from your venue’s list. Their team confirms it and it lands in your locker.</dd></div>
-      <div><dt>Message your venue</dt><dd>Send their team a note. Announcements from your venue arrive in your app.</dd></div>
+      <div><dt>Request a bottle</dt><dd>Ask for one from your venue’s list. Your venue confirms it and it lands in your locker.</dd></div>
+      <div><dt>Message your venue</dt><dd>Send its team a note. Announcements from your venue arrive in your app.</dd></div>
     </dl>
   </div>
 </section>
@@ -426,8 +428,8 @@ PAGES['members'] = dict(path='/members', title='Horreum for members: your wine l
     </div>
     <ol class="steps">
       <li><h3>Your venue invites you</h3><p>An email arrives once your venue sets up your locker.</p></li>
-      <li><h3>Confirm it’s you</h3><p>Enter your email and a six-digit code we send, then choose a password.</p></li>
       <li><h3>Get the app</h3><p>Download Horreum for iPhone or Android. It also runs in a browser at app.horreum.cloud.</p></li>
+      <li><h3>Confirm it’s you</h3><p>Enter your email and a six-digit code we send, then choose a password.</p></li>
     </ol>
   </div>
 </section>
@@ -461,11 +463,12 @@ PAGES['about'] = dict(path='/about', title='About Horreum',
         <p>Horreum does both jobs. Venues get one exact record to work from. Members get an app that makes their collection something to enjoy.</p>
 
         <h2>Founder</h2>
-        <p>Gabriel Collins founded Horreum and builds it. He has worked in fine dining for four years: serving, bartending, running expo and host stand. For about a year and a half he has been a floor manager.</p>
-        <p class="sign">Gabriel Collins<span>Managing Member, HORREUM LLC</span></p>
+        <p>Gabriel Collins founded Horreum and built it.</p>
+        <p>He has worked in fine dining since 2022: support roles, serving, bartending, running expo, all before becoming a floor manager in 2025.</p>
+        <p class="sign">Gabriel Collins<span>Managing Member, HORREUM</span></p>
 
         <h2>Name</h2>
-        <p>A <i>horreum</i> was a Roman storehouse: a fortified building for grain, oil and wine, run on careful ledgers. Our glyph is a storehouse front, with a pediment, two columns, and a bar across its door.</p>
+        <p>A <i>horreum</i> was a Roman storehouse: a fortified building for grain, oil and wine, run on careful ledgers. Our glyph is a storehouse front with a pediment, two columns and a bar across its door.</p>
 
         <h2>Company</h2>
         <p>HORREUM LLC is a Michigan company based in Grand Rapids, founded in 2026. It is founder-owned.</p>
@@ -535,13 +538,13 @@ def faq(items):
     return '<div class="faq">\n' + '\n'.join('<details><summary>%s</summary><div class="a"><p>%s</p></div></details>' % (q, a) for q, a in items) + '\n</div>'
 
 MEMBER_FAQ = [
- ('How do I sign in for the first time?', 'Open the app, tap <b>Set up your account</b>, and enter the email address your venue has on file. We email you a six-digit code. Enter it, choose a password, and you are in. Nothing in your invitation email can expire; a fresh code is sent whenever you ask for one.'),
- ('I forgot my password.', 'Tap <b>Forgot password</b> on the sign-in screen. We send a code to your email; enter it and choose a new password. To change your password while signed in, open your profile, tap <b>Change password</b>, and confirm with a code in the same way.'),
+ ('How do I sign in for the first time?', 'Open the app, tap <b>Set up your account</b> and enter the email address your venue has on file. We email you a six-digit code. Enter it, choose a password, and you are in. Nothing in your invitation email can expire; a fresh code is sent whenever you ask for one.'),
+ ('I forgot my password.', 'Tap <b>Forgot password</b> on the sign-in screen. We send a code to your email; enter it and choose a new password. To change your password while signed in, open your profile, tap <b>Change password</b> and confirm with a code in the same way.'),
  ('How do I get it on my phone?', 'Horreum is an app for iPhone and Android: find it on the App Store or Google Play. It also runs in a browser at app.horreum.cloud. On iPhone, open it in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>. On Android, tap <b>Install app</b> when prompted, or choose it from your browser menu.'),
- ('How do I have a bottle brought to my table?', 'Open your collection, tap a bottle, and show its code to your server. They scan it and are walked straight to your bottle. If you have several of one wine, any of them will do.'),
- ('Where do tasting notes come from?', 'Horreum writes a tasting note for every wine on the platform, palate first, then a story of its people and place, so notes read in one voice wherever you keep your wine.'),
+ ('How do I have a bottle brought to my table?', 'Open your collection, tap a bottle and show its code to your server. They scan it and go straight to your bottle. If you have several of one wine, any of them will do.'),
+ ('Where do tasting notes come from?', 'Horreum writes a tasting note for every wine on the platform: palate first, then a story of its people and place. Notes read in one voice wherever you keep your wine.'),
  ('My venue has my name wrong.', 'Open your profile and change the name you go by; that is what your app shows. Your venue keeps its own record for its ledger.'),
- ('Can I request a bottle?', 'Yes. From your venue’s list in Browse, tap <b>Request</b>. Their team confirms it and settles it as usual, or in the app if your venue has turned on payments.'),
+ ('Can I request a bottle?', 'Yes. From your venue’s list in Browse, tap <b>Request</b>. Your venue confirms it and settles it as usual, or in the app if it has turned on payments.'),
  ('How do I delete my account?', 'In the app, open <b>Profile settings</b> and choose <b>Close account</b>. Or see <a href="/delete-account">Delete your account</a> for other ways.'),
 ]
 STAFF_FAQ = [
@@ -550,7 +553,7 @@ STAFF_FAQ = [
  ('A bottle was pulled and its tag came back. Can we reuse it?', 'Yes. A pulled bottle’s tag is <i>pending return</i>. Anyone with reclaim permission can reclaim it, and it becomes available again.'),
  ('I logged a pull but cannot approve it.', 'Servers and bartenders submit pulls; managers, directors and admins approve them. A bottle stays in its locker until approved. Your manager can grant approval rights per account.'),
  ('Where do I set up bar coolers and a walk-in?', 'Storage spots live under <b>Locations</b> in your management console. Add a spot for each place a bottle can physically sit; choose it when adding a bottle, or move a bottle from its locker view.'),
- ('A member never received their invitation.', 'Check the email on their record, then <b>Resend invite</b>. They can also open the app and tap <b>Set up your account</b> with their email on file. An invitation itself is not required.'),
+ ('A member never received their invitation.', 'Check the email on their record, then tap <b>Resend invite</b>. They can also open the app and tap <b>Set up your account</b> with their email on file. An invitation itself is not required.'),
 ]
 
 PAGES['support'] = dict(path='/support', title='Horreum support', dock=False,
@@ -559,7 +562,7 @@ PAGES['support'] = dict(path='/support', title='Horreum support', dock=False,
 <section class="head">
   <div class="wrap">
     <h1>Support</h1>
-    <p class="lede">Fastest is <b>Report a bug</b> in your profile menu: it arrives with the details we need. Answers to common questions are below, then a form.</p>
+    <p class="lede">Fastest: tap <b>Report a bug</b> in your profile menu. Your report arrives with the details we need. Answers to common questions are below, then a form.</p>
     <div class="cta">
       <a class="btn" href="#write">Write to support</a>
       <a class="link" href="mailto:{MAIL}">{MAIL}</a>
@@ -577,7 +580,7 @@ PAGES['support'] = dict(path='/support', title='Horreum support', dock=False,
         </div>
         <div class="row2">
           <label class="field"><span>Venue</span><input name="venue" placeholder="Which venue’s program"></label>
-          <label class="field"><span>You are a</span><select name="role"><option>Member</option><option>Venue staff</option><option>Venue owner or manager</option></select></label>
+          <label class="field"><span>You are</span><select name="role"><option>Member</option><option>Venue staff</option><option>Venue owner or manager</option></select></label>
         </div>
         <label class="field"><span>What is happening</span><textarea name="message" placeholder="What you tapped, what you expected, what happened instead"></textarea></label>
         <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
